@@ -10,10 +10,10 @@ upstream:
   tag-pattern: '^v(\d+\.\d+(?:\.\d+)?)$'
   version-template: '{1}'
   versioning: semver
-  version: "36.2"
+  version: "37.0"
   artifact:
     url: https://github.com/protocolbuffers/protobuf/releases/download/v{version}/protobuf-{version}.tar.gz
-    sha256: 3d9642a662d10e68ebae5e53f14dcce5105684212d5078f8e0d47d1ab3ae6b64
+    sha256: d754516f16e6b7ebe8a7bb7584e58660732cfff9e26a06d559153d72ed52467d
 image:
   entrypoint: [protoc]
   cmd: [--help]
