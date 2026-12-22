@@ -145,7 +145,7 @@ protobuf publishes no signature or checksum file for its `protobuf-<version>.tar
 
 ## Updates
 
-The project checks the releases of [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf/releases) every 15 minutes and skips release candidates. A release is picked up once it is 24 hours old. Its source tarball is checked against the digest GitHub records for the release asset, the new version and the tarball's SHA-256 are committed to `package.yml`, and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built. Fixes that protobuf releases for an older series, such as 34.2 after 35.0, are not built.
+The project checks the releases of [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf/releases) several times a day and skips release candidates. A release is picked up once it is 24 hours old. Its source tarball is checked against the digest GitHub records for the release asset, the new version and the tarball's SHA-256 are committed to `package.yml`, and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built. Fixes that protobuf releases for an older series, such as 34.2 after 35.0, are not built.
 
 The images of the current version are also rebuilt when the Ubuntu or Alpine base image changes and at least every 7 days, so distro security fixes reach the current tags.
 
